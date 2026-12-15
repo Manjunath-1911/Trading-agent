@@ -1,0 +1,299 @@
+{
+ "grid": {
+  "5m_rr0": {
+   "trades": 2024,
+   "win_rate_pct": 29.3,
+   "avg_r": 0.073,
+   "total_r": 148.0,
+   "profit_factor": 1.1,
+   "max_dd_r": 44.5,
+   "cagr_pct": 8.4,
+   "max_dd_pct": 21.3,
+   "sharpe_monthly_ann": 0.61
+  },
+  "5m_rr1": {
+   "trades": 2024,
+   "win_rate_pct": 50.3,
+   "avg_r": -0.033,
+   "total_r": -66.6,
+   "profit_factor": 0.94,
+   "max_dd_r": 90.2,
+   "cagr_pct": -4.4,
+   "max_dd_pct": 37.3,
+   "sharpe_monthly_ann": -0.58
+  },
+  "5m_rr1.5": {
+   "trades": 2024,
+   "win_rate_pct": 41.6,
+   "avg_r": -0.013,
+   "total_r": -25.4,
+   "profit_factor": 0.98,
+   "max_dd_r": 56.5,
+   "cagr_pct": -2.0,
+   "max_dd_pct": 26.1,
+   "sharpe_monthly_ann": -0.2
+  },
+  "5m_rr2": {
+   "trades": 2024,
+   "win_rate_pct": 35.9,
+   "avg_r": -0.016,
+   "total_r": -32.7,
+   "profit_factor": 0.98,
+   "max_dd_r": 84.3,
+   "cagr_pct": -2.6,
+   "max_dd_pct": 36.0,
+   "sharpe_monthly_ann": -0.19
+  },
+  "5m_rr3": {
+   "trades": 2024,
+   "win_rate_pct": 31.7,
+   "avg_r": 0.028,
+   "total_r": 56.4,
+   "profit_factor": 1.04,
+   "max_dd_r": 40.0,
+   "cagr_pct": 2.8,
+   "max_dd_pct": 19.2,
+   "sharpe_monthly_ann": 0.28
+  },
+  "15m_rr0": {
+   "trades": 2012,
+   "win_rate_pct": 40.3,
+   "avg_r": 0.052,
+   "total_r": 105.1,
+   "profit_factor": 1.09,
+   "max_dd_r": 44.6,
+   "cagr_pct": 6.1,
+   "max_dd_pct": 20.2,
+   "sharpe_monthly_ann": 0.59
+  },
+  "15m_rr1": {
+   "trades": 2012,
+   "win_rate_pct": 52.2,
+   "avg_r": 0.013,
+   "total_r": 26.1,
+   "profit_factor": 1.03,
+   "max_dd_r": 33.0,
+   "cagr_pct": 1.4,
+   "max_dd_pct": 15.5,
+   "sharpe_monthly_ann": 0.23
+  },
+  "15m_rr1.5": {
+   "trades": 2012,
+   "win_rate_pct": 45.5,
+   "avg_r": 0.029,
+   "total_r": 58.1,
+   "profit_factor": 1.06,
+   "max_dd_r": 33.2,
+   "cagr_pct": 3.3,
+   "max_dd_pct": 15.9,
+   "sharpe_monthly_ann": 0.44
+  },
+  "15m_rr2": {
+   "trades": 2012,
+   "win_rate_pct": 42.8,
+   "avg_r": 0.051,
+   "total_r": 102.2,
+   "profit_factor": 1.09,
+   "max_dd_r": 35.3,
+   "cagr_pct": 6.1,
+   "max_dd_pct": 16.4,
+   "sharpe_monthly_ann": 0.7
+  },
+  "15m_rr3": {
+   "trades": 2012,
+   "win_rate_pct": 40.8,
+   "avg_r": 0.061,
+   "total_r": 123.3,
+   "profit_factor": 1.11,
+   "max_dd_r": 45.0,
+   "cagr_pct": 7.4,
+   "max_dd_pct": 20.4,
+   "sharpe_monthly_ann": 0.74
+  },
+  "30m_rr0": {
+   "trades": 1965,
+   "win_rate_pct": 46.7,
+   "avg_r": 0.059,
+   "total_r": 116.3,
+   "profit_factor": 1.13,
+   "max_dd_r": 32.8,
+   "cagr_pct": 7.2,
+   "max_dd_pct": 15.4,
+   "sharpe_monthly_ann": 0.83
+  },
+  "30m_rr1": {
+   "trades": 1965,
+   "win_rate_pct": 53.5,
+   "avg_r": 0.042,
+   "total_r": 82.0,
+   "profit_factor": 1.11,
+   "max_dd_r": 19.6,
+   "cagr_pct": 5.1,
+   "max_dd_pct": 9.4,
+   "sharpe_monthly_ann": 0.83
+  },
+  "30m_rr1.5": {
+   "trades": 1965,
+   "win_rate_pct": 48.6,
+   "avg_r": 0.046,
+   "total_r": 90.4,
+   "profit_factor": 1.11,
+   "max_dd_r": 28.2,
+   "cagr_pct": 5.5,
+   "max_dd_pct": 13.4,
+   "sharpe_monthly_ann": 0.78
+  },
+  "30m_rr2": {
+   "trades": 1965,
+   "win_rate_pct": 47.5,
+   "avg_r": 0.056,
+   "total_r": 109.1,
+   "profit_factor": 1.13,
+   "max_dd_r": 25.8,
+   "cagr_pct": 6.7,
+   "max_dd_pct": 12.2,
+   "sharpe_monthly_ann": 0.88
+  },
+  "30m_rr3": {
+   "trades": 1965,
+   "win_rate_pct": 46.8,
+   "avg_r": 0.059,
+   "total_r": 116.3,
+   "profit_factor": 1.13,
+   "max_dd_r": 30.5,
+   "cagr_pct": 7.2,
+   "max_dd_pct": 14.5,
+   "sharpe_monthly_ann": 0.86
+  },
+  "60m_rr0": {
+   "trades": 1684,
+   "win_rate_pct": 50.9,
+   "avg_r": 0.03,
+   "total_r": 50.2,
+   "profit_factor": 1.09,
+   "max_dd_r": 23.7,
+   "cagr_pct": 3.0,
+   "max_dd_pct": 11.5,
+   "sharpe_monthly_ann": 0.51
+  },
+  "60m_rr1": {
+   "trades": 1684,
+   "win_rate_pct": 53.1,
+   "avg_r": 0.029,
+   "total_r": 48.1,
+   "profit_factor": 1.09,
+   "max_dd_r": 17.5,
+   "cagr_pct": 2.9,
+   "max_dd_pct": 8.4,
+   "sharpe_monthly_ann": 0.57
+  },
+  "60m_rr1.5": {
+   "trades": 1684,
+   "win_rate_pct": 51.6,
+   "avg_r": 0.044,
+   "total_r": 74.8,
+   "profit_factor": 1.14,
+   "max_dd_r": 17.2,
+   "cagr_pct": 4.6,
+   "max_dd_pct": 8.3,
+   "sharpe_monthly_ann": 0.83
+  },
+  "60m_rr2": {
+   "trades": 1684,
+   "win_rate_pct": 51.0,
+   "avg_r": 0.035,
+   "total_r": 59.0,
+   "profit_factor": 1.11,
+   "max_dd_r": 18.2,
+   "cagr_pct": 3.6,
+   "max_dd_pct": 8.8,
+   "sharpe_monthly_ann": 0.62
+  },
+  "60m_rr3": {
+   "trades": 1684,
+   "win_rate_pct": 50.9,
+   "avg_r": 0.032,
+   "total_r": 54.3,
+   "profit_factor": 1.1,
+   "max_dd_r": 18.2,
+   "cagr_pct": 3.3,
+   "max_dd_pct": 8.8,
+   "sharpe_monthly_ann": 0.56
+  }
+ },
+ "walk_forward": {
+  "picks": [
+   [
+    2021,
+    [
+     30,
+     1.0
+    ]
+   ],
+   [
+    2022,
+    [
+     15,
+     3.0
+    ]
+   ],
+   [
+    2023,
+    [
+     15,
+     3.0
+    ]
+   ],
+   [
+    2024,
+    [
+     15,
+     3.0
+    ]
+   ],
+   [
+    2025,
+    [
+     15,
+     3.0
+    ]
+   ],
+   [
+    2026,
+    [
+     15,
+     3.0
+    ]
+   ]
+  ],
+  "trades": 1503,
+  "total_r": 71.3,
+  "avg_r": 0.047
+ },
+ "in_sample_best": {
+  "cell": [
+   5,
+   0.0
+  ],
+  "avg_r": 0.073,
+  "deflated_sharpe": 0.416
+ },
+ "default_30m_2r": {
+  "avg_r": 0.056,
+  "deflated_sharpe": 0.666
+ },
+ "cost_sensitivity_30m_2r": {
+  "0": {
+   "total_r": 151.9,
+   "avg_r": 0.077
+  },
+  "1.5": {
+   "total_r": 109.1,
+   "avg_r": 0.056
+  },
+  "3": {
+   "total_r": 66.3,
+   "avg_r": 0.034
+  }
+ }
+}

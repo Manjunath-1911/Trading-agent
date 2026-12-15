@@ -10,6 +10,16 @@ US indices, the DAX, gold and crypto on **prop-firm accounts** (funded accounts 
 > which strategies are real. The **live strategies themselves stay private**; the engine ships with a textbook
 > opening-range breakout as a runnable example.
 
+## Documentation
+
+| Document | Contents |
+|---|---|
+| [Architecture](docs/ARCHITECTURE.md) | Component and per-cycle diagrams, process model, where each engineering concern lives |
+| [Backtesting methodology](docs/BACKTESTING.md) | One code path, no look-ahead, fill model, data handling, walk-forward and deflated Sharpe |
+| [Performance metrics](docs/PERFORMANCE.md) | The example strategy on 8 years of NASDAQ 1-minute data; the private system's walk-forward retention |
+| [Risk and failure analysis](docs/RISK_AND_FAILURES.md) | Risk layers, failure modes with detection and tests, production incidents, remaining risks |
+| [Demo video script](docs/DEMO_SCRIPT.md) | A 4-minute walkthrough, step by step |
+
 ## Why it is built the way it is
 
 A prop-firm account is closed the moment equity breaches a daily or overall limit — one bad afternoon ends it. So the
@@ -42,6 +52,8 @@ flowchart LR
     E --> SF[Account breaker<br/>daily / overall equity]
     SF -->|halt flag + heartbeat| L
     E --> EV[(events.jsonl<br/>trades.db / csv)]
+    S --> BT[Backtester<br/>same strategy code] --> R[Report<br/>metrics + equity curve]
+    EV --> R
 ```
 
 Each cycle ([`runtime.py`](tradebot/runtime.py)): account breaker → honour the shared book → per strategy, highest rank
@@ -107,18 +119,22 @@ out-of-sample numbers, not the backtest's.
 
 ```bash
 pip install -r requirements.txt
-pytest -q                                   # 24 tests, no MetaTrader needed
+pytest -q                                   # 32 tests, no MetaTrader needed
 python -m research_method.demo_overfitting
+python -m tradebot.backtest --csv data/US100_1m.csv --cost 1.5 --out reports/orb   # your own 1-minute CSV
+python -m tradebot.report --db logs/trades.db --out reports/live                    # same metrics on live trades
 python -m tradebot.runtime --paper          # Windows + a running MT5 terminal: simulated fills on live bars
 ```
 
 Real orders need `MODE=LIVE`, `DRY_RUN=0` **and** a `LIVE_ARMED` marker file — a copied `.env` alone never trades.
 
 ```
-tradebot/          engine: runtime, broker (MT5 + simulator), ledger, safety, risk, clock, feeds, news gate, ops
+tradebot/          engine: runtime, broker (MT5 + simulator), ledger, safety, risk, clock, feeds, news gate, ops,
+                   backtest (same fill rules as the simulator), report (metrics, equity SVG)
 tradebot/strategies/   the strategy contract + an example opening-range breakout
-research_method/   walk-forward selection, deflated Sharpe, overfitting demo
-tests/             full-day engine replays on synthetic tapes, ledger, breaker, clock, research tools
+research_method/   walk-forward selection, deflated Sharpe, overfitting demo, the ORB study behind PERFORMANCE.md
+docs/              architecture, backtesting method, performance, risk and failures, demo script
+tests/             full-day engine replays, backtest/engine parity, ledger, breaker, clock, report, research tools
 ```
 
 *Python 3.11 · numpy · pandas · MetaTrader 5 API · pytest · GitHub Actions. Not investment advice; past backtests do not
